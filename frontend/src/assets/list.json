@@ -1,0 +1,34 @@
+[
+    {
+        "id":1,
+        "name":"story book",
+        "title":"orem, ipsum dolor sit amet consectetur",
+        "category":"free",
+        "price":0,
+        "image":""
+    },
+    {
+        "id":4,
+        "name":"magic book",
+        "title":"magic, ipsum dolor sit amet consectetur",
+        "category":"free",
+        "price":0,
+        "image":""
+    },
+     {
+        "id":2,
+        "name":"food book",
+        "title":"orem, ipsum dolor sit amet consectetur",
+        "category":"food",
+        "price":20,
+        "image":"./Banner.png"
+    },
+     {
+        "id":3,
+        "name":"sport book",
+        "title":"orem, ipsum dolor sit amet consectetur",
+        "category":"sport",
+        "price":30,
+        "image":"./Banner.png"
+    }
+]
